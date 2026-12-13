@@ -1,0 +1,6 @@
+{
+  "name": "Text2Vid Free",
+  "description": "حوّل أفكارك المكتوبة إلى مقاطع فيديو بسهولة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

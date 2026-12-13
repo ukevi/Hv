@@ -1,0 +1,56 @@
+<resources>
+    <string name="app_name">Text2Vid Free</string>
+    <string name="app_subtitle">حوّل أفكارك المكتوبة إلى مقاطع فيديو بسهولة</string>
+
+    <string name="prompt_section_title">وصف الفيديو</string>
+    <string name="prompt_placeholder">اكتب وصف الفيديو المطلوب بالعربية أو الإنجليزية…</string>
+    <string name="prompt_char_counter">%1$d / %2$d حرف</string>
+    <string name="btn_clear_prompt">مسح النص</string>
+    <string name="btn_enhance_prompt">تحسين الوصف تلقائيًا</string>
+    <string name="btn_enhancing_prompt">جاري تحسين الوصف…</string>
+
+    <string name="examples_section_title">أمثلة جاهزة بنقرة واحدة</string>
+    <string name="example_nature_title">مشهد طبيعي</string>
+    <string name="example_product_title">إعلان منتج</string>
+    <string name="example_cinematic_title">لقطة سينمائية</string>
+    <string name="example_animation_title">رسوم متحركة</string>
+
+    <string name="controls_section_title">إعدادات الفيديو</string>
+    <string name="style_label">الأسلوب البصري</string>
+    <string name="aspect_label">أبعاد الفيديو</string>
+    <string name="duration_label">مدة الفيديو</string>
+    <string name="duration_5s">5 ثوانٍ</string>
+    <string name="duration_8s">8 ثوانٍ</string>
+
+    <string name="btn_generate_video">إنشاء الفيديو</string>
+    <string name="btn_generating_video">جاري الإنشاء…</string>
+    <string name="btn_retry">إعادة المحاولة</string>
+    <string name="btn_download_video">تحميل الفيديو</string>
+    <string name="btn_copy_prompt">نسخ الوصف</string>
+    <string name="btn_share_video">مشاركة</string>
+
+    <string name="stage_1_preparing">1. تجهيز الوصف</string>
+    <string name="stage_2_generating">2. توليد المشهد</string>
+    <string name="stage_3_processing">3. معالجة الفيديو النهائي</string>
+
+    <string name="result_section_title">النتيجة النهائية</string>
+    <string name="result_ready_badge">الفيديو جاهز للمشاهدة</string>
+    <string name="ai_studio_ready_badge">توليد ذكي فوري • بدون مفاتيح</string>
+
+    <string name="history_section_title">سجل المحاولات السابقة</string>
+    <string name="history_empty_title">لا توجد محاولات سابقة بعد</string>
+    <string name="history_empty_subtitle">ابدأ بكتابة وصف أو اختر مثالاً جاهزاً لإنشاء أول مقطع فيديو.</string>
+    <string name="btn_reload_prompt">إعادة التحميل</string>
+    <string name="btn_clear_history">مسح السجل</string>
+
+    <string name="msg_prompt_copied">تم نسخ الوصف إلى الحافظة</string>
+    <string name="msg_prompt_enhanced">تم تحسين الوصف بنجاح</string>
+    <string name="msg_video_saved">تم حفظ الفيديو في معرض الأفلام: %1$s</string>
+    <string name="msg_video_save_failed">تعذر حفظ الفيديو على الجهاز</string>
+    <string name="msg_empty_prompt_error">يرجى كتابة وصف للفيديو أولاً</string>
+    <string name="msg_network_timeout">انتهت مهلة الاتصال أثناء المعالجة. يرجى التحقق من الشبكة والمحاولة مرة أخرى.</string>
+
+    <string name="cd_toggle_theme">تبديل الوضع الداكن والفاتح</string>
+    <string name="cd_studio_banner">خلفية استوديو Text2Vid Free</string>
+    <string name="cd_delete_history_item">حذف من السجل</string>
+</resources>
